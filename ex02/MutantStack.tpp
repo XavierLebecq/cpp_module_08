@@ -6,11 +6,9 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/25 21:33:25 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/25 22:48:52 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 17:11:02 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "MutantStack.hpp"
 
 template <typename T>
 MutantStack<T>::MutantStack() : std::stack<T>(){}
@@ -39,6 +37,18 @@ typename MutantStack<T>::iterator MutantStack<T>::begin()
 
 template <typename T>
 typename MutantStack<T>::iterator MutantStack<T>::end()
+{
+	return (this->c.end());
+}
+
+template <typename T>
+typename MutantStack<T>::const_iterator MutantStack<T>::begin() const
+{
+	return (this->c.begin());
+}
+
+template <typename T>
+typename MutantStack<T>::const_iterator MutantStack<T>::end() const
 {
 	return (this->c.end());
 }
