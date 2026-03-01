@@ -6,14 +6,12 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/25 16:51:42 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/25 20:02:33 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 17:14:05 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Span.hpp"
-#include <iostream>
 #include <stdexcept>
-#include <cmath>
 #include <limits>
 #include <algorithm>
 
@@ -56,15 +54,16 @@ void	Span::addNumber(int value)
 
 long long	Span::shortestSpan()
 {
-	size_t	i = 1;
-	long long to_ret = std::numeric_limits<long long>::max();
 	if (_v.size() < 2)
-		throw std::length_error("Span too short (requieres at least 2 values)");
+		throw std::length_error("Span too short (requires at least 2 values)");
 	std::vector<int> sorted = std::vector<int>(_v);
     std::sort(sorted.begin(), sorted.end());
+	long long to_ret = std::numeric_limits<long long>::max();
+	size_t	i = 1;
 	while (i < sorted.size())
 	{
-		long long tmp = sorted[i] - sorted[i - 1];
+		long long tmp = static_cast<long long>(sorted[i]) -
+			static_cast<long long>(sorted[i - 1]);
 		if (tmp < 0)
 			tmp = -tmp;
 		if (tmp < to_ret)
@@ -77,7 +76,7 @@ long long	Span::shortestSpan()
 long long	Span::longestSpan()
 {
 	if (_v.size() < 2)
-		throw std::length_error("Span too short (requieres at least 2 values)");
+		throw std::length_error("Span too short (requires at least 2 values)");
 	long long	min = *std::min_element(_v.begin(), _v.end());
 	long long	max = *std::max_element(_v.begin(), _v.end());
 	long long to_ret = max - min;
