@@ -6,14 +6,14 @@
 #    By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/02/23 10:57:13 by xlebecq           #+#    #+#              #
-#    Updated: 2026/02/25 21:09:05 by xlebecq          ###   ########.fr        #
+#    Updated: 2026/03/01 10:45:00 by xlebecq          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME		= mutated_abomination
 CXX			= c++
 CXXFLAGS	= -Wall -Wextra -Werror -std=c++98
-CPPFLAGS	= -MMD -MP -I.
+CPPFLAGS	= -MMD -MP
 SRC			= main.cpp
 OBJ			= $(SRC:.cpp=.o)
 DEPS		= $(OBJ:.o=.d)
