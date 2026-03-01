@@ -6,11 +6,12 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/25 16:40:02 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/03/01 10:17:53 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 17:14:16 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #pragma once
+
 #include <vector>
 
 class Span
