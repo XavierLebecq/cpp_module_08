@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/25 16:40:02 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/25 19:46:35 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 10:17:53 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,9 +23,9 @@ class Span
 		Span();
 		Span(unsigned int const N);
 		Span(Span const &copy);
-		Span			&operator=(Span const &rhs);
+		Span	&operator=(Span const &rhs);
 		~Span();
-		void			addNumber(int value);
+		void		addNumber(int value);
 		long long	shortestSpan();
 		long long	longestSpan();
 };
